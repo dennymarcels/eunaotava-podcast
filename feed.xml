@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Eu Não Tava Entendendo Nada</title>
+<link>https://dennymarcels.github.io/eunaotava-podcast</link>
+<atom:link href="https://dennymarcels.github.io/eunaotava-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+<language>pt-br</language>
+<description>O podcast semanal para quem não tava entendendo nada: as notícias políticas relevantes da semana, do Brasil e do mundo, mas com contexto. Roteiro escrito e narrado por inteligência artificial, a partir de reportagens publicadas na semana.</description>
+<itunes:summary>O podcast semanal para quem não tava entendendo nada: as notícias políticas relevantes da semana, do Brasil e do mundo, mas com contexto. Roteiro escrito e narrado por inteligência artificial, a partir de reportagens publicadas na semana.</itunes:summary>
+<itunes:author>Eu Não Tava Entendendo Nada</itunes:author>
+<itunes:type>episodic</itunes:type>
+<itunes:explicit>false</itunes:explicit>
+<itunes:category text="News"><itunes:category text="Politics"/></itunes:category>
+<itunes:image href="https://dennymarcels.github.io/eunaotava-podcast/capa.jpg"/>
+<image><url>https://dennymarcels.github.io/eunaotava-podcast/capa.jpg</url><title>Eu Não Tava Entendendo Nada</title><link>https://dennymarcels.github.io/eunaotava-podcast</link></image>
+<itunes:owner><itunes:name>Eu Não Tava Entendendo Nada</itunes:name><itunes:email>ceccon.dm@gmail.com</itunes:email></itunes:owner>
+<lastBuildDate>Wed, 23 Dec 2026 00:27:48 +0000</lastBuildDate>
+<item><title>Semana de 14 a 20 de dezembro de 2026</title><description>Na Política Nacional, a Lei da Dosimetria no STF, Ibaneis Rocha na mira da PF, a Cúpula do G20 nos Estados Unidos e a formação do governo Lula. Na Política Internacional, Maduro na Justiça americana, trocas de prisioneiros na Crimeia e a presença de Israel em Gaza.
+
+Neste episódio:
+- STF valida Lei da Dosimetria e Moraes inicia redução de penas do 8 de Janeiro
+- Operação mira Ibaneis Rocha e decisões sobre ministros do STF no caso Master vão para 2027
+- Cúpula do G20 nos Estados Unidos
+- Montagem do governo Lula 4 e resistência do Republicanos
+- Maduro pede imunidade nos EUA e militar que atuou em sua captura é condenado
+- Troca de prisioneiros e ataques à Ponte da Crimeia
+- Disparos israelenses atingem a ONU, e novo governo mantém presença em Gaza
+
+Roteiro e narração gerados por inteligência artificial.</description><itunes:summary>Na Política Nacional, a Lei da Dosimetria no STF, Ibaneis Rocha na mira da PF, a Cúpula do G20 nos Estados Unidos e a formação do governo Lula. Na Política Internacional, Maduro na Justiça americana, trocas de prisioneiros na Crimeia e a presença de Israel em Gaza.
+
+Neste episódio:
+- STF valida Lei da Dosimetria e Moraes inicia redução de penas do 8 de Janeiro
+- Operação mira Ibaneis Rocha e decisões sobre ministros do STF no caso Master vão para 2027
+- Cúpula do G20 nos Estados Unidos
+- Montagem do governo Lula 4 e resistência do Republicanos
+- Maduro pede imunidade nos EUA e militar que atuou em sua captura é condenado
+- Troca de prisioneiros e ataques à Ponte da Crimeia
+- Disparos israelenses atingem a ONU, e novo governo mantém presença em Gaza
+
+Roteiro e narração gerados por inteligência artificial.</itunes:summary><enclosure url="https://github.com/dennymarcels/eunaotava-podcast/releases/download/2026-W51/episodio-W51.mp3" length="13704299" type="audio/mpeg"/><guid isPermaLink="false">eunaotava-2026-W51</guid><pubDate>Wed, 23 Dec 2026 00:27:38 +0000</pubDate><itunes:duration>00:19:02</itunes:duration><itunes:episodeType>full</itunes:episodeType><itunes:explicit>false</itunes:explicit></item>
+</channel>
+</rss>
